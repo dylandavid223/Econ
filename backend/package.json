@@ -1,0 +1,31 @@
+{
+  "name": "stadiecon-backend",
+  "version": "1.0.0",
+  "description": "StadiEcon API - Kenyan athlete marketplace + IoT performance backend",
+  "type": "module",
+  "main": "src/server.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "check": "node --check src/app.js && node --check src/server.js && node --check src/config/env.js && node --check src/config/db.js",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "env:check": "node scripts/check-env.js",
+    "db:setup": "node scripts/db-setup.js --schema",
+    "db:seed": "node scripts/db-setup.js --seed"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
